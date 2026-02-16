@@ -1,0 +1,9 @@
+moveSpeed = 1.5;
+jumpSpeed = -5;
+apple = false;
+apples = 0;
+choice = "";
+gotoRoom = 0;
+text = noone;
+rooms = 0;
+done = [0,0,0,0,0,0,0,0,0,0,0]

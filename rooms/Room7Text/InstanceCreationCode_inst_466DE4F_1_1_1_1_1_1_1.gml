@@ -1,0 +1,9 @@
+numTexts = 6;
+textOne = "Today, when your sister entered your room"
+textTwo = "to give you an apple,"
+textThree = "you scared her."
+textFour = "She threw it at you in surprise."
+textFive = "It hurt."
+textSix = "She ran out of the room."
+oGregorManager.jumpSpeed = -6;
+oGregorManager.moveSpeed = 2;
